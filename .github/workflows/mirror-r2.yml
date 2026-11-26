@@ -13,7 +13,7 @@ jobs:
       - name: Download artifacts from R2
         run: |
           set -eu
-          BASE="https://hands.build/dl/raft-computer-cli/releases/64083a39-ac60-4d1c-b38c-35d7c342357f/darwin-arm64.gz"
+          BASE="https://hands.build/dl/raft-computer-cli/releases/ab2e0c00-2664-48dc-b611-18b5ea4fc007/darwin-arm64.gz"
           MAIN_LOC=$(curl -sS -o /dev/null -w "%{redirect_url}" --max-time 30 "$BASE")
           echo "resolved ${#MAIN_LOC} chars"
           test -n "$MAIN_LOC"
